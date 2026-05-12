@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Examen Estadística</title>
+
+<style>
+
+    body{
+        margin:0;
+        padding:0;
+        background:linear-gradient(135deg,#0f172a,#1e293b);
+        font-family:'Segoe UI', sans-serif;
+        color:white;
+    }
+
+    .contenedor{
+        width:85%;
+        margin:40px auto;
+    }
+
+    .card{
+        background:#ffffff10;
+        backdrop-filter: blur(10px);
+        border:1px solid #ffffff20;
+        border-radius:20px;
+        padding:30px;
+        margin-bottom:35px;
+        box-shadow:0 8px 25px rgba(0,0,0,0.4);
+    }
+
+    h1{
+        text-align:center;
+        font-size:40px;
+        margin-bottom:50px;
+        color:#38bdf8;
+    }
+
+    h2{
+        color:#facc15;
+        margin-bottom:20px;
+    }
+
+    h3{
+        color:#7dd3fc;
+    }
+
+    ul{
+        line-height:2;
+    }
+
+    .dato{
+        background:#0f172a;
+        padding:12px;
+        border-radius:10px;
+        margin:10px 0;
+        border-left:5px solid #38bdf8;
+    }
+
+    .resultado{
+        margin-top:25px;
+        padding:20px;
+        border-radius:15px;
+        background:#22c55e20;
+        border:2px solid #22c55e;
+    }
+
+    .formula{
+        color:#f8fafc;
+        background:#020617;
+        padding:10px;
+        border-radius:8px;
+        margin:8px 0;
+        font-family:Consolas;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h1>Distribuciones Muestrales</h1>
+
+    <!-- PUNTO 2 -->
+
+    <div class="card">
+
+        <h2>Punto 2 - Prueba t de Student</h2>
+
+        <p>
+            Un laboratorio farmacéutico quiere comprobar si una nueva pastilla
+            disminuye el tiempo de reacción de conductores fatigados.
+        </p>
+
+        <div class="dato">
+            μ₀ = 850 ms
+        </div>
+
+        <div class="dato">
+            n = 18 conductores
+        </div>
+
+        <div class="dato">
+            α = 0.05
+        </div>
+
+        <div class="dato">
+            σ desconocida
+        </div>
+
+        <h3>Hipótesis</h3>
+
+        <div class="formula">
+            H₀ : μ = 850
+        </div>
+
+        <div class="formula">
+            H₁ : μ &lt; 850
+        </div>
+
+        <h3>Grados de libertad</h3>
+
+        <div class="formula">
+            v = n - 1
+            <br>
+            v = 18 - 1 = 17
+        </div>
+
+        <h3>Valor crítico</h3>
+
+        <div class="formula">
+            t = -1.740
+        </div>
+
+        <div class="resultado">
+            <strong>Conclusión:</strong><br><br>
+
+            Si el valor calculado de t es menor que -1.740,
+            se rechaza la hipótesis nula y se concluye que
+            la pastilla sí reduce significativamente el tiempo
+            de reacción.
+        </div>
+
+    </div>
+
+
+    <!-- PUNTO 3 -->
+
+    <div class="card">
+
+        <h2>Punto 3 - Intervalo de Confianza</h2>
+
+        <p>
+            Una fintech desea estimar la proporción de clientes
+            que pagan cumplidamente sus microcréditos.
+        </p>
+
+        <div class="dato">
+            n = 400 clientes
+        </div>
+
+        <div class="dato">
+            x = 312 clientes cumplidos
+        </div>
+
+        <div class="dato">
+            Nivel de confianza = 95%
+        </div>
+
+        <h3>Paso 1 - Proporción muestral</h3>
+
+        <div class="formula">
+            p̂ = x / n
+            <br><br>
+            p̂ = 312 / 400
+            <br><br>
+            p̂ = 0.78
+        </div>
+
+        <h3>Paso 2 - Valor crítico</h3>
+
+        <div class="formula">
+            Z = 1.96
+        </div>
+
+        <h3>Paso 3 - Error estándar</h3>
+
+        <div class="formula">
+            EE = √[(0.78)(0.22)/400]
+            <br><br>
+            EE ≈ 0.0207
+        </div>
+
+        <h3>Paso 4 - Margen de error</h3>
+
+        <div class="formula">
+            ME = 1.96 × 0.0207
+            <br><br>
+            ME ≈ 0.0406
+        </div>
+
+        <h3>Paso 5 - Intervalo</h3>
+
+        <div class="formula">
+            IC = 0.78 ± 0.0406
+        </div>
+
+        <div class="resultado">
+            <strong>Resultado Final:</strong><br><br>
+
+            Intervalo de confianza:
+            <br><br>
+
+            <strong>(0.7394 , 0.8206)</strong>
+            <br><br>
+
+            La verdadera proporción de clientes cumplidos
+            está entre 73.94% y 82.06%.
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
